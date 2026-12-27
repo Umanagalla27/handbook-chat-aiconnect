@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nimbus handbook assistant</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist/aiconnect-elements.js" {{SITE_KEY_ATTRIBUTE}} defer></script>
+    <style>
+      body { margin: 0; background: var(--aic-ground, #fff); color: var(--aic-ink, #1b1b1f); font-family: system-ui, sans-serif; }
+      main { display: grid; gap: 16px; max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+      h1 { margin: 0; font-size: clamp(28px, 4vw, 40px); }
+      p { margin: 0; color: var(--aic-muted, #5c5c66); font-size: 17px; line-height: 1.5; }
+      aiconnect-chat { --aic-inline-height: 600px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Ask the Nimbus handbook</h1>
+      <p>Answers come from the handbook, name their section, and run on your own AI account. Nimbus is a made-up company.</p>
+      <aiconnect-chat variant="inline" mcp="/api/mcp" heading="Handbook assistant" credit
+        system="You answer questions about the Nimbus employee handbook. Call search_handbook before every answer and use only the text it returns. After each fact, name its source as (Document, Section). If the results are empty or do not answer the question, say the handbook does not cover it and suggest asking the People team. Never guess a number. Answer in the visitor's language."
+        suggestions='["How many leave days carry over?", "My laptop was stolen, what do I do?", "What is the notice period?"]'
+        tool-labels='{"search_handbook": "Searching the handbook", "list_topics": "Listing the topics"}'></aiconnect-chat>
+    </main>
+  </body>
+</html>

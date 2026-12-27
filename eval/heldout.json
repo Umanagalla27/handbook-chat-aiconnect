@@ -1,0 +1,14 @@
+[
+  {"question": "Do sick days roll over to January?", "expected": "leave#sick-leave"},
+  {"question": "How many weeks off do new fathers get?", "expected": "leave#parental-leave"},
+  {"question": "Which class can I fly on a short flight?", "expected": "expenses#travel-booking"},
+  {"question": "Is alcohol reimbursed?", "expected": "expenses#meals-while-travelling"},
+  {"question": "When are meetings scheduled?", "expected": "remote-work#core-hours"},
+  {"question": "Can I send a password over email?", "expected": "security#passwords-and-sign-in"},
+  {"question": "When do I return my laptop after leaving?", "expected": "leaving#final-settlement"},
+  {"question": "Who approves a 20,000 rupee course?", "expected": "onboarding#learning-budget"},
+  {"question": "Is there a gym membership?", "expected": null},
+  {"question": "What is the CEO's phone number?", "expected": null},
+  {"question": "How do I bake bread?", "expected": null},
+  {"question": "Do we get a yearly bonus?", "expected": null}
+]
